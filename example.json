@@ -1,0 +1,7 @@
+{
+  "schema": {"paths": ["packages/schema"], "dependsOn": []},
+  "auth": {"paths": ["services/auth"], "dependsOn": ["schema"]},
+  "checkout": {"paths": ["services/checkout"], "dependsOn": ["schema", "auth"]},
+  "web": {"paths": ["apps/web"], "dependsOn": ["checkout"]},
+  "docs": {"paths": ["docs"], "dependsOn": []}
+}
